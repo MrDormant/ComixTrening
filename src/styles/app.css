@@ -1,0 +1,123 @@
+/* Дополнения поверх comic.css: роутер, формы, учебник */
+
+.issue {
+  display: block;
+  padding: 22px 0 40px;
+  animation: issueIn 0.4s ease both;
+}
+
+.nav-btn {
+  text-decoration: none;
+}
+
+a.btn {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.auth-card {
+  max-width: 480px;
+  margin: 24px auto 40px;
+  padding: 28px;
+  background: var(--white);
+  border: 4px solid var(--ink);
+  box-shadow: var(--shadow-lg);
+}
+
+.auth-card h2 {
+  font-family: "Bangers", Impact, "Arial Black", sans-serif;
+  font-size: 42px;
+  letter-spacing: 0.03em;
+  margin: 8px 0 10px;
+}
+
+.auth-lead {
+  color: var(--muted);
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.auth-card label {
+  display: block;
+  font-weight: 800;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.auth-card input {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 3px solid var(--ink);
+  background: var(--paper-2);
+  font: inherit;
+  font-weight: 700;
+}
+
+.auth-card .btn {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.auth-switch {
+  margin-top: 14px;
+  font-weight: 800;
+}
+
+.auth-switch a,
+.mission a,
+.learn-card a {
+  color: var(--blue);
+}
+
+.form-error {
+  color: var(--red);
+  font-weight: 800;
+  margin: 8px 0;
+}
+
+.learn-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.learn-card {
+  background: var(--white);
+  border: 3px solid var(--ink);
+  box-shadow: var(--shadow);
+  padding: 18px 20px;
+}
+
+.learn-card h3 {
+  font-family: "Bangers", Impact, "Arial Black", sans-serif;
+  font-size: 26px;
+  margin: 4px 0 10px;
+}
+
+.learn-card p,
+.learn-card li {
+  font-weight: 700;
+  color: var(--muted);
+  margin: 6px 0;
+}
+
+.learn-card ul,
+.learn-card ol {
+  padding-left: 20px;
+}
+
+.learn-card code {
+  font-size: 13px;
+  background: var(--yellow);
+  border: 2px solid var(--ink);
+  padding: 0 5px;
+}
+
+@media print {
+  .auth-card,
+  .learn-grid {
+    display: none !important;
+  }
+}
